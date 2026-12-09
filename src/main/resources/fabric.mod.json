@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "cropindicator",
+  "version": "${version}",
+  "name": "Mature Crop Indicator",
+  "description": "Displays a toggleable green exclamation point over harvest-ready vanilla and Croptopia crops.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.cropindicator.CropIndicatorClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~26.3",
+    "fabric-api": "*"
+  }
+}
